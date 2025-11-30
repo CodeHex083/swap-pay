@@ -113,9 +113,3 @@ Follow the setup guide here:
 
 
 ---
-
-
-
-
-> 🛠 Built at **Namaste Jupiverse Hackathon – Hyderabad**  
-> ⚡ Powered by **Jupiter Exchange** + **Solana**
